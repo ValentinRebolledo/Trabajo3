@@ -1,4 +1,4 @@
-public class Main {
+public class Main { //Valentín Rebolledo
     public static void main(String[] args) {
         Personaje p1 = new Personaje("pepe", 50, 12);
         p1.mostrarEstado();
